@@ -148,6 +148,7 @@ jobs:
           target_commitish: ${{ github.sha }}
           name: Aura AI ${{ inputs.release_tag || github.ref_name }}
           generate_release_notes: true
+          draft: true
           prerelease: true
           make_latest: false
           files: |
@@ -164,3 +165,12 @@ jobs:
             Install `Aura-AI.apk` on an Android device. This alpha release is signed with a
             temporary debug key for testing; it is not compatible with an install signed by
             another key and is not intended for Play Store distribution.
+
+      - name: Publish release after uploading assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ inputs.release_tag || github.ref_name }}
+        run: |
+          RELEASE_ID="$(gh release view "$RELEASE_TAG" --repo "$GH_REPO" --json id --jq .id)"
+          gh api --method PATCH "repos/$GH_REPO/releases/$RELEASE_ID" -F draft=false
