@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aura_notif_accent">#2563EB</color>
+    <color name="aura_notif_accent_cyan">#06B6D4</color>
+    <color name="aura_notif_accent_violet">#7C3AED</color>
+    <color name="aura_notif_card_bg">#F4F8FF</color>
+    <color name="aura_notif_card_border">#CBD5E1</color>
+    <color name="aura_notif_text_primary">#0B1220</color>
+    <color name="aura_notif_text_secondary">#334155</color>
+    <color name="aura_notif_brand_text">#1D4ED8</color>
+    <color name="aura_notif_badge_bg">#E0ECFF</color>
+    <color name="aura_notif_token_bg">#DCFCE7</color>
+    <color name="aura_notif_token_text">#047857</color>
+</resources>

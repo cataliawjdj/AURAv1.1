@@ -1,0 +1,215 @@
+{
+  "project_info": {
+    "project_number": "627663930785",
+    "firebase_url": "https://gen-lang-client-0242827541-default-rtdb.firebaseio.com",
+    "project_id": "gen-lang-client-0242827541",
+    "storage_bucket": "gen-lang-client-0242827541.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627663930785:android:dc421191b0cb6234ae77e0",
+        "android_client_info": {
+          "package_name": "Shabaz.aura.ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "627663930785-qmp4un08kgj9rt4tm5o32pj0sguqt6i2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApV2q-7Q86QC2aEJ6WjLzlLiw-DaUUBPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "627663930785-qmp4un08kgj9rt4tm5o32pj0sguqt6i2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627663930785:android:a9ca6f4629136dfcae77e0",
+        "android_client_info": {
+          "package_name": "com.aistudio.auraai.vkpqrx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "627663930785-1e65ragks3rmpsshqju3tuf2cg8src4g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.auraai.vkpqrx",
+            "certificate_hash": "8fc57771ae89806b769e8003b443fc4e9bec4eca"
+          }
+        },
+        {
+          "client_id": "627663930785-1v8anafiucih9f3nf04olckbtqjhksq5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.auraai.vkpqrx",
+            "certificate_hash": "37856f8f4d898794226b162b41879387a7069cb0"
+          }
+        },
+        {
+          "client_id": "627663930785-9l6j8d4qv9gq9seqissf11nfe08pas6b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.auraai.vkpqrx",
+            "certificate_hash": "ab469a3f1917b73827fd59e08317ae01a3f995b7"
+          }
+        },
+        {
+          "client_id": "627663930785-9n8hmpq6ngd3ecrprgg614qfoae8jv12.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.auraai.vkpqrx",
+            "certificate_hash": "95cbc9011e55a449f610ef602577a6ff902771ba"
+          }
+        },
+        {
+          "client_id": "627663930785-d1bdr917qu52omvk2500tir1pgtofnk7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.auraai.vkpqrx",
+            "certificate_hash": "deb1bf5f78e26f1bdba1671e2fbc67c71f79b71b"
+          }
+        },
+        {
+          "client_id": "627663930785-kamlf6142bg4srl990q1fb4f7l28be60.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.auraai.vkpqrx",
+            "certificate_hash": "5b5e0eacb750c9634d3de3f82c37ed978c383541"
+          }
+        },
+        {
+          "client_id": "627663930785-phkqv5up13eecjqp09l6aei3ta4gf9lr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.auraai.vkpqrx",
+            "certificate_hash": "1d34c802cb401aeb875641603612abd6138f8b11"
+          }
+        },
+        {
+          "client_id": "627663930785-rn911gu0vnqpirkpe4gjedbk9gcj42si.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.auraai.vkpqrx",
+            "certificate_hash": "8195fa415687444ddfcf0404d550fc1b0db8eabb"
+          }
+        },
+        {
+          "client_id": "627663930785-t3id8jl0gj7maet0t2p0gu5fb5q71uqf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.auraai.vkpqrx",
+            "certificate_hash": "7c6f282ddec2a8b62f60f13ed0f20f799bbfe568"
+          }
+        },
+        {
+          "client_id": "627663930785-qmp4un08kgj9rt4tm5o32pj0sguqt6i2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApV2q-7Q86QC2aEJ6WjLzlLiw-DaUUBPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "627663930785-qmp4un08kgj9rt4tm5o32pj0sguqt6i2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627663930785:android:88aa217d3c9ef030ae77e0",
+        "android_client_info": {
+          "package_name": "com.aistudio.aurabuilder.kqzmpt"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "627663930785-bp9th15t6a2iist0uf7980craike7m6b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.aurabuilder.kqzmpt",
+            "certificate_hash": "940e602d8fd6320deae6d870b34335f24541326f"
+          }
+        },
+        {
+          "client_id": "627663930785-qmp4un08kgj9rt4tm5o32pj0sguqt6i2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApV2q-7Q86QC2aEJ6WjLzlLiw-DaUUBPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "627663930785-qmp4un08kgj9rt4tm5o32pj0sguqt6i2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627663930785:android:313c96b24b931fcbae77e0",
+        "android_client_info": {
+          "package_name": "shabaz.aura.ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "627663930785-rjm4ggpt7qk17akh01ooamftaejro3ft.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "shabaz.aura.ai",
+            "certificate_hash": "b505f7c27ad8fa509a35cd6afc058480b5b01f70"
+          }
+        },
+        {
+          "client_id": "627663930785-qmp4un08kgj9rt4tm5o32pj0sguqt6i2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApV2q-7Q86QC2aEJ6WjLzlLiw-DaUUBPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "627663930785-qmp4un08kgj9rt4tm5o32pj0sguqt6i2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
