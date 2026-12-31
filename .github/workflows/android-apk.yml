@@ -172,5 +172,8 @@ jobs:
           GH_REPO: ${{ github.repository }}
           RELEASE_TAG: ${{ inputs.release_tag || github.ref_name }}
         run: |
-          RELEASE_ID="$(gh release view "$RELEASE_TAG" --repo "$GH_REPO" --json id --jq .id)"
+          RELEASE_ID="$(gh api "repos/$GH_REPO/releases?per_page=100" |
+            jq -r --arg tag "$RELEASE_TAG" '.[] | select(.tag_name == $tag) | .id' |
+            head -n 1)"
+          test -n "$RELEASE_ID"
           gh api --method PATCH "repos/$GH_REPO/releases/$RELEASE_ID" -F draft=false
